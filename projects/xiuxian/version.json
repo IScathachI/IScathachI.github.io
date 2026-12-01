@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "project": "修仙：力量在涨，岁月在走",
+  "showcase_version": "2026.12.01",
+  "recorded_date": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "material_source_commit": "a75102545e8a64ec57b0e296fdfefbcebe540b06",
+  "project_url": "https://github.com/IScathachI/IScathachI.github.io/tree/main/projects/xiuxian",
+  "version_notes": "versions/2026.12.01/README.md",
+  "scope": "showcase_materials",
+  "playable_download_available": false,
+  "assets": [
+    {
+      "path": "files/TorresYang_XiuXian.pdf",
+      "git_blob_sha": "72ac2672a2b4711bd515477fb2c29cc789b1af56",
+      "size_bytes": 10193799,
+      "source_commit": "a75102545e8a64ec57b0e296fdfefbcebe540b06"
+    },
+    {
+      "path": "media/xiuxian_demo.mp4",
+      "git_blob_sha": "0a100ca1ade99d083e885bb630bfb09627bc5493",
+      "size_bytes": 46600837,
+      "source_commit": "a75102545e8a64ec57b0e296fdfefbcebe540b06"
+    },
+    {
+      "path": "img/hero.jpg",
+      "git_blob_sha": "7473b3cad02a2cc8aa548d1feb740d1e045c37f7",
+      "size_bytes": 255706,
+      "source_commit": "a75102545e8a64ec57b0e296fdfefbcebe540b06"
+    }
+  ]
+}
